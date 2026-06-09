@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "odds-api-arbitrage-scanner"
+version = "0.1.0"
+description = "A starter arbitrage scanner for odds-api.net with mock mode, live API support, and optional Discord alerts."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "odds-api.net" }
+]
+dependencies = [
+  "requests>=2.31.0"
+]
+keywords = [
+  "sports-betting",
+  "odds-api",
+  "arbitrage",
+  "bookmaker-odds",
+  "sports-odds",
+  "betting-odds"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0"
+]
+
+[project.scripts]
+odds-arb = "odds_api_arbitrage_scanner.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,25 @@
+1. City FC vs Rovers
+   Market: h2h
+   Profit: 7.88%
+   Implied probability: 0.9270
+   Starts: 2026-06-14T08:00:00Z
+   Best prices:
+   - City FC: 2.58 at Bookmaker B
+   - Draw: 3.62 at Bookmaker A
+   - Rovers: 3.80 at Bookmaker A
+   Stake plan for total stake 100.00:
+   - City FC: stake 41.81 for payout 107.88
+   - Draw: stake 29.80 for payout 107.88
+   - Rovers: stake 28.39 for payout 107.88
+
+2. Brisbane Broncos vs Melbourne Storm
+   Market: h2h
+   Profit: 1.57%
+   Implied probability: 0.9845
+   Starts: 2026-06-12T09:50:00Z
+   Best prices:
+   - Brisbane Broncos: 2.12 at Bookmaker A
+   - Melbourne Storm: 1.95 at Bookmaker B
+   Stake plan for total stake 100.00:
+   - Brisbane Broncos: stake 47.91 for payout 101.57
+   - Melbourne Storm: stake 52.09 for payout 101.57
