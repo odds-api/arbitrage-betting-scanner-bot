@@ -1,7 +1,8 @@
 # Odds API Arbitrage Scanner
 
-A Python starter project for scanning bookmaker prices from odds-api.net and finding simple arbitrage opportunities.
+A Python repo  for scanning bookmaker prices to find risk-free arbitrage bets,
 
+Free key and account (Plug and play)
 [Get a free Odds API key](https://odds-api.net/signup?utm_source=github&utm_medium=repo&utm_campaign=odds-api-arbitrage-scanner&utm_content=readme_top_cta) | [Coverage](https://odds-api.net/coverage?utm_source=github&utm_medium=repo&utm_campaign=odds-api-arbitrage-scanner&utm_content=readme_coverage) | [Docs](https://odds-api.net/docs?utm_source=github&utm_medium=repo&utm_campaign=odds-api-arbitrage-scanner&utm_content=readme_docs) | [Pricing](https://odds-api.net/pricing?utm_source=github&utm_medium=repo&utm_campaign=odds-api-arbitrage-scanner&utm_content=readme_pricing)
 
 ## What this does
